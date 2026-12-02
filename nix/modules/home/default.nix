@@ -16,6 +16,7 @@
     ./bash.nix
     ./zsh.nix
     ./fish.nix
+    ./discord.nix
   ];
 
   home.username = "chaotic_nylo";
