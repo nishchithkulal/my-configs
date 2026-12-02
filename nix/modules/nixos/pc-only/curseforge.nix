@@ -3,20 +3,20 @@
 
 let
   curseforge = pkgs.writeShellScriptBin "curseforge" ''
-    APPIMAGE="$HOME/Games/curseforge-latest-linux.AppImage"
+    APPIMAGE="$HOME/CurseForge/curseforge-latest-linux.AppImage"
 
     if [ ! -f "$APPIMAGE" ]; then
       echo "CurseForge AppImage not found: $APPIMAGE"
       exit 1
     fi
 
-    chmod +x "$APPIMAGE"
-    exec "$APPIMAGE" "$@"
+    exec ${pkgs.appimage-run}/bin/appimage-run "$APPIMAGE" "$@"
   '';
 in
 {
   environment.systemPackages = [
     curseforge
+    pkgs.appimage-run
   ];
 }
 
