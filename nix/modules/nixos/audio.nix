@@ -11,6 +11,8 @@
     jack.enable = true;
   };
 
+  environment.sessionVariables.ALSOFT_DRIVERS = "pulse";
+
   environment.systemPackages = with pkgs; [
     pulseaudio     # only for the `pactl` tool (PulseAudio itself stays off)
     pavucontrol    # GUI volume/output control
