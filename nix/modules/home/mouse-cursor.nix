@@ -18,4 +18,11 @@ in
         xcursor-size ${toString cursor.size}
     }
   '';
+
+  # Umbriel's cursor
+  xdg.configFile."umbriel-nix/cursor.toml".text = ''
+    [input.cursor]
+    theme = "${cursor.name}"
+    size = ${toString cursor.size}
+  '';
 }

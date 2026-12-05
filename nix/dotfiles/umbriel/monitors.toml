@@ -1,0 +1,4 @@
+# niri: monitors.kdl
+# BenQ GW2490 (PC monitor): 100 Hz. Confirm the name with `umbriel outputs`.
+[output."PNP(BNQ) BenQ GW2490 BBR0640101Q"]
+mode = "1920x1080@100"

@@ -1,0 +1,5 @@
+# niri: starup.kdl, misc.kdl, debug.kdl
+[general]
+autostart = ["noctalia"]
+show_cheatsheet = false   # niri: hotkey-overlay { skip-at-startup }
+focus_on_activate = true  # notification actions / window activation from Noctalia

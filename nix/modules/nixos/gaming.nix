@@ -10,7 +10,6 @@
   programs.gamescope.enable = true;   # Valve's game compositor (fixes fullscreen/scaling)
 
   environment.systemPackages = with pkgs; [
-    lutris
     heroic
     steam-run        # runs non-Nix Linux binaries (SKLauncher, random game tarballs)
   ];

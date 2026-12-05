@@ -7,6 +7,8 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # No nixpkgs "follows": the binary cache only matches Umbriel's own pin
+    umbriel.url = "github:noctalia-dev/umbriel/cachix";
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";

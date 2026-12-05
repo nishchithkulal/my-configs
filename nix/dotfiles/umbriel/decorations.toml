@@ -1,0 +1,23 @@
+# niri: window-rules.kdl (corners, CSD), layout.kdl (focus ring), decorations.kdl (blur)
+[appearance]
+prefer_no_csd = true
+corner_radius = 20
+border_width = 2          # the focus ring
+outer_border_width = 0
+
+[appearance.shadow]
+enabled = false
+
+# niri's blur is global strength; saturation/noise were set on the terminal rule
+[appearance.blur]
+passes = 3
+radius = 3                # niri offset 2.5 (Umbriel takes whole numbers)
+saturation = 1.3
+noise = 0.03
+
+[colors.border]
+focused = "#FFB38AFF"     # painted over by the gradient effect
+unfocused = "#00000000"
+
+[effects]
+border = "focus-gradient"

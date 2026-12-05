@@ -1,0 +1,12 @@
+# niri: window-rules.kdl
+
+# Glass effect for terminals
+[[window_rule]]
+match.app_id = ["^com\\.mitchellh\\.ghostty$", "^kitty$"]
+blur = true
+
+# Umbriel only: float the screen-share picker
+[[window_rule]]
+match.app_id = "^dev\\.noctalia\\.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }

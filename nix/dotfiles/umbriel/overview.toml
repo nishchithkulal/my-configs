@@ -1,0 +1,19 @@
+# niri: niri-overview.kdl, wallpaper-layer.kdl
+[overview]
+zoom = 0.75               # niri used 0.90; 0.75 is Umbriel's maximum
+workspace_wallpaper = false
+background_blur = false
+shortcuts = false
+titles = false
+close_buttons = false
+
+# Transparent workspaces, so the wallpaper stays put behind them
+[colors.overview]
+background_tint = "#00000000"
+workspace_background = "#00000000"
+
+# niri's default top-left hot corner
+[hot_corners.top_left]
+enabled = true
+delay_ms = 0
+action = "overview-toggle"
