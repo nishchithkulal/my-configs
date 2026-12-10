@@ -1,7 +1,6 @@
 { pkgs, ... }:
-
 {
-  home.packages = with pkgs; [
-    gwenview
+  home.packages = [
+    pkgs.kdePackages.gwenview
   ];
 }
