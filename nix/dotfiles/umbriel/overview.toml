@@ -12,8 +12,3 @@ close_buttons = false
 background_tint = "#00000000"
 workspace_background = "#00000000"
 
-# niri's default top-left hot corner
-[hot_corners.top_left]
-enabled = true
-delay_ms = 0
-action = "overview-toggle"
