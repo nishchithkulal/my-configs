@@ -24,7 +24,7 @@
 "Mod+Q" = "window-close"
 "Mod+T" = "spawn ghostty"
 "Mod+B" = "spawn brave-origin"
-"Mod+E" = "spawn nautilus"
+"Mod+E" = "spawn luciole"
 "Mod+Tab" = { action = "overview-toggle", repeat = false }
 
 # Audio and brightness
@@ -96,3 +96,37 @@
 "Mod+WheelDown" = { action = "window-focus-right", cooldown_ms = 150 }
 "Mod+Shift+WheelUp" = { action = "workspace-previous", cooldown_ms = 200 }
 "Mod+Shift+WheelDown" = { action = "workspace-next", cooldown_ms = 200 }
+
+# Layout modes (workspace-set-layout)
+"Mod+Alt+1" = "workspace-set-layout scrolling"
+"Mod+Alt+2" = "workspace-set-layout dwindle"
+"Mod+Alt+3" = "workspace-set-layout master"
+"Mod+Alt+4" = "workspace-set-layout stacking"
+"Mod+Alt+M" = "workspace-set-layout toggle"                      # cycle all four
+"Mod+Alt+N" = "workspace-set-layout toggle scrolling master"     # flip between two
+
+# Floating
+"Mod+Shift+Space" = "window-toggle-floating"
+"Mod+Ctrl+Space" = "window-focus-switch-floating"                # jump between floating and tiled
+"Mod+Alt+P" = "window-toggle-pinned"                             # keep window above others
+"Mod+Alt+Z" = "window-toggle-scratchpad"
+
+# Extend / resize (width in scrolling, main-area size in master, etc.)
+"Mod+R" = "window-cycle-primary-extent"                          # presets 1/3, 1/2, 2/3
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Ctrl+R" = "window-cycle-secondary-extent"                   # the other axis (height)
+"Mod+Minus" = "window-modify-primary-extent -0.1"
+"Mod+Equal" = "window-modify-primary-extent 0.1"
+"Mod+Shift+Minus" = "window-modify-secondary-extent -0.1"
+"Mod+Shift+Equal" = "window-modify-secondary-extent 0.1"
+"Mod+Ctrl+F" = "window-toggle-maximize-to-edges"                 # fills screen, no gaps or borders
+
+# Column and tab handling
+"Mod+BracketLeft" = "window-consume-or-expel-left"               # stack into left column, or split out
+"Mod+BracketRight" = "window-consume-or-expel-right"
+"Mod+Alt+T" = "column-toggle-tabbed"                             # tabs on or off for this column
+
+# Dwindle and master specifics
+"Mod+Alt+S" = "layout-toggle-split"                              # dwindle: flip split direction
+"Mod+Alt+Comma" = "layout-master-count-decrease"
+"Mod+Alt+Period" = "layout-master-count-increase"

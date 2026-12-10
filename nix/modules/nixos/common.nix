@@ -8,6 +8,7 @@
     ./fonts.nix
     ./niri.nix
     ./umbriel.nix
+    ./luciole.nix
     ./noctalia.nix
     ./secrets.nix
     ./bluetooth.nix

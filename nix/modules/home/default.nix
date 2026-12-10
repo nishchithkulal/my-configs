@@ -3,6 +3,7 @@
   imports = [
     ./niri.nix
     ./umbriel.nix
+    ./luciole.nix
     ./kitty.nix
     ./shell-aliases.nix
     ./apps.nix
