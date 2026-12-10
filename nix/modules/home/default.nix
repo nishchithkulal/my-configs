@@ -19,6 +19,7 @@
     ./zsh.nix
     ./fish.nix
     ./discord.nix
+    ./gwenview.nix
   ];
 
   home.username = "chaotic_nylo";
