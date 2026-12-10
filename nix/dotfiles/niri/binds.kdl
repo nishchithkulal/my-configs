@@ -25,7 +25,7 @@ binds {
   Mod+Q { close-window; }
   Mod+T { spawn-sh "ghostty"; }
   Mod+B { spawn "brave-origin"; }
-  Mod+E { spawn "nautilus"; }
+  Mod+E { spawn "luciole"; }
   Mod+Tab repeat=false { toggle-overview; }
 
   // Audio and brightness
